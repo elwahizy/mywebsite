@@ -1,31 +1,45 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <title>Layout Master</title>
-  <link rel="stylesheet" type="text/css" href="./style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elwahizy — thoughtful technology, web, and digital work.">
+  <title>Elwahizy | Technology for what’s next</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <nav class="zone blue sticky">
-        <ul class="main-nav">
-         <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="jobs.html">Jobs</a></li>
-          <li class="push"><a href="contact.html">Contact</a></li>
-       </ul> 
-      </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="zone blue sticky">
+    <nav aria-label="Main navigation">
+      <ul class="main-nav">
+        <li><a href="./index.html" aria-current="page">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./jobs.html">Opportunities</a></li>
+        <li class="push"><a href="./contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <div class="container zone"><img class="cover" src="images/img/undraw.png"></div>
-  <div class="zone blue grid-wrapper">
-        <div class="box zone"><img src="images/img/files_2.png"></div>
-        <div class="box zone"><img src="images/img/server_2_2.png"></div>
-        <div class="box zone"><img src="images/img/monitor_settings_2.png"></div>
-        <div class="box zone"><img src="images/img/server_3.png"></div>
-        <div class="box zone"><img src="images/img/data_storage_2_2.png"></div>
-        <div class="box zone"><img src="images/img/monitor_coding_2.png"></div>
-        <div class="box zone"><img src="images/img/desktop_analytics_2.png"></div>
-        <div class="box zone"><img src="images/img/server_safe_2.png"></div>
-  </div>
-  <footer class="zone yellow">Finally Done</footer>
-  <script src="./script.js"></script>
+  <main id="main">
+    <section class="container">
+      <img class="cover" src="./images/img/undraw.png" alt="Illustration of a person working at a computer">
+    </section>
+    <section class="zone blue" aria-label="Illustrations">
+      <ul class="grid-wrapper">
+        <li class="box"><img src="./images/img/files_2.png" alt="Illustration of files and documents" loading="lazy"></li>
+        <li class="box"><img src="./images/img/server_2_2.png" alt="Illustration of a server" loading="lazy"></li>
+        <li class="box"><img src="./images/img/monitor_settings_2.png" alt="Illustration of a monitor showing settings" loading="lazy"></li>
+        <li class="box"><img src="./images/img/server_3.png" alt="Illustration of server hardware" loading="lazy"></li>
+        <li class="box"><img src="./images/img/data_storage_2_2.png" alt="Illustration of data storage" loading="lazy"></li>
+        <li class="box"><img src="./images/img/monitor_coding_2.png" alt="Illustration of code on a monitor" loading="lazy"></li>
+        <li class="box"><img src="./images/img/desktop_analytics_2.png" alt="Illustration of analytics on a desktop screen" loading="lazy"></li>
+        <li class="box"><img src="./images/img/server_safe_2.png" alt="Illustration of a secure server" loading="lazy"></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="zone yellow">
+    <p>Elwahizy Website · Thoughtful technology for what’s next</p>
+  </footer>
 </body>
 </html>
